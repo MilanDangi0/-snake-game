@@ -1,0 +1,63 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101820;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 550px;
+    margin: 30px auto;
+}
+
+h1 {
+    color: #7CFC00;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+    color: #7CFC00;
+}
+
+canvas {
+    width: 100%;
+    max-width: 500px;
+    background: #182c25;
+    border: 3px solid #7CFC00;
+    border-radius: 10px;
+}
+
+.buttons {
+    margin: 15px;
+}
+
+button {
+    padding: 12px 22px;
+    margin: 5px;
+    border: none;
+    border-radius: 7px;
+    background: #7CFC00;
+    color: #101820;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #b2ff66;
+    transform: scale(1.05);
+}
+
+#message {
+    color: #ffcc00;
+    min-height: 30px;
+}
+
+.instructions {
+    color: #aaa;
+    font-size: 14px;
+}
